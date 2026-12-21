@@ -5,20 +5,20 @@
 class Patent < Formula
   desc "Patent Connector CLI - patent/trademark tools, against a server or in-process"
   homepage "https://patent.dev"
-  version "1.17.10"
+  version "1.17.11"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://get.patent.dev/patent_1.17.10_darwin_amd64.tar.gz"
-      sha256 "509f980a1c7b9071c800b5aef3217ca89a7e6793b29741db0302894e92d653ef"
+      url "https://get.patent.dev/patent_1.17.11_darwin_amd64.tar.gz"
+      sha256 "8fe4a7dab688588f74a4d48037436db4ece51f6f3180536ca3b61f8c87ee317a"
 
       define_method(:install) do
         bin.install "patent"
       end
     end
     if Hardware::CPU.arm?
-      url "https://get.patent.dev/patent_1.17.10_darwin_arm64.tar.gz"
-      sha256 "300f2a78cbb3db6d7b957c3d04993c99487bf982fe5a74abd427ab3f4f1a12cc"
+      url "https://get.patent.dev/patent_1.17.11_darwin_arm64.tar.gz"
+      sha256 "7352de4a34d11bbdb87d449b336e99d4bd7f2f68fca6e11b852a691505a5e42c"
 
       define_method(:install) do
         bin.install "patent"
@@ -28,15 +28,15 @@ class Patent < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://get.patent.dev/patent_1.17.10_linux_amd64.tar.gz"
-      sha256 "e6ec2bf8954263208a2b0897e3ffd5b544ca68f6c6cdb9d54832e1e13264766c"
+      url "https://get.patent.dev/patent_1.17.11_linux_amd64.tar.gz"
+      sha256 "384eadda2d76173617ccfc06e739c96f6fba80b24f18708e152509968aa49fe6"
       define_method(:install) do
         bin.install "patent"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://get.patent.dev/patent_1.17.10_linux_arm64.tar.gz"
-      sha256 "9203e68871d2cae3e0bf3c53eb013887f626635b93f37012a28e9f792958a6c6"
+      url "https://get.patent.dev/patent_1.17.11_linux_arm64.tar.gz"
+      sha256 "d497ce7a5894a341b3582e38a3d578d28174d299905be256ad541c165912c337"
       define_method(:install) do
         bin.install "patent"
       end
